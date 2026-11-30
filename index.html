@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100b1c">
+  <meta name="description" content="Nexo Saúde — estratégia, criatividade e comunicação para marcas e negócios da saúde.">
+  <title>Nexo Saúde | Comunicação que move a saúde</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#08070c;--bg2:#111018;--panel:#1a1424;--purple:#9700ff;--lilac:#c9a5ff;--white:#faf9fc;--muted:#b8b2c1;--line:rgba(225,211,255,.14);--dark:#120d1d}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:"DM Sans",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button{font:inherit}
+    .wrap{width:min(1160px,calc(100% - 48px));margin:auto}.topline{height:3px;background:linear-gradient(90deg,#6c43c5,#d9caff,#8156d8)}
+    header{position:sticky;top:0;z-index:20;background:rgba(8,7,12,.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-.7px;font-size:19px}.brandmark{width:34px;height:34px;border:1px solid rgba(215,201,255,.55);border-radius:11px;display:grid;place-items:center;color:var(--lilac);font-size:20px;box-shadow:0 0 24px rgba(169,135,255,.16)}.brand-logo{display:block;width:166px;height:auto;max-height:48px;object-fit:contain}.footer-logo{width:150px}.brand small{display:block;font:500 9px "DM Sans";letter-spacing:2.4px;color:#b8a9d4;margin-top:-4px}
+    .links{display:flex;gap:30px;align-items:center;color:#d3cadd;font-size:13px}.links a:hover{color:white}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:13px 20px;background:var(--lilac);color:#1b102b;font-size:13px;font-weight:700;transition:.25s}.nav-cta:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 10px 35px rgba(169,135,255,.25)}.menu{display:none;background:none;border:0;color:white;font-size:25px}
+    .hero{position:relative;overflow:hidden;padding:112px 0 100px;background:radial-gradient(ellipse at 78% 42%,rgba(132,0,255,.20),transparent 38%),radial-gradient(ellipse at 10% 15%,rgba(87,0,160,.18),transparent 32%),linear-gradient(135deg,#09080d,#100b17 55%,#08070c)}
+    .hero:before{content:"";position:absolute;width:540px;height:540px;border:1px solid rgba(151,0,255,.28);border-radius:50%;right:-80px;top:20px;box-shadow:0 0 0 42px rgba(205,185,255,.025),0 0 0 90px rgba(205,185,255,.018)}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center;position:relative}.eyebrow{display:flex;align-items:center;gap:10px;color:var(--lilac);font-size:11px;letter-spacing:2.2px;text-transform:uppercase;font-weight:700}.dot{width:7px;height:7px;background:#bda5ff;border-radius:50%;box-shadow:0 0 15px #bda5ff}
+    h1,h2,h3{font-family:Manrope,sans-serif;letter-spacing:-1.8px;line-height:1.08;margin:0}h1{font-size:clamp(44px,6vw,76px);max-width:720px;margin:23px 0}.gradient{background:linear-gradient(100deg,#fff 8%,#c8adff 54%,#8d6ad5);-webkit-background-clip:text;background-clip:text;color:transparent}.hero-copy{font-size:17px;line-height:1.8;color:#c6bdcf;max-width:540px}.hero-actions{display:flex;gap:13px;align-items:center;margin-top:32px;flex-wrap:wrap}.btn-outline{border:1px solid rgba(222,207,255,.32);border-radius:999px;padding:12px 19px;font-size:13px;color:#eee8f7}.btn-outline:hover{background:rgba(255,255,255,.06)}
+    .hero-art{height:450px;position:relative;display:grid;place-items:center}.brand-stage{width:min(100%,470px);height:330px;position:relative;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 55%,rgba(118,0,220,.20),transparent 58%),linear-gradient(145deg,rgba(255,255,255,.035),rgba(255,255,255,0));border:1px solid rgba(173,105,255,.18);border-radius:24px;box-shadow:0 25px 90px rgba(0,0,0,.35),inset 0 0 60px rgba(139,0,255,.07);overflow:hidden}.hero-logo{position:relative;z-index:2;width:88%;height:auto;filter:drop-shadow(0 0 22px rgba(146,0,255,.20));animation:float 7s ease-in-out infinite}.neon-arc{position:absolute;width:520px;height:220px;border:2px solid rgba(145,0,255,.75);border-radius:50%;filter:drop-shadow(0 0 8px #8500ff);transform:rotate(-25deg)}.arc-one{top:-165px;left:-220px}.arc-two{right:-350px;bottom:-155px;transform:rotate(-25deg)}.float-card{position:absolute;background:rgba(34,22,55,.78);border:1px solid rgba(222,207,255,.18);backdrop-filter:blur(12px);padding:13px 16px;border-radius:14px;font-size:11px;color:#e8e0f4;box-shadow:0 15px 45px rgba(0,0,0,.25)}.float-card b{display:block;font-size:13px;color:white}.fc1{top:48px;right:0}.fc2{bottom:55px;left:0}@keyframes float{50%{transform:translateY(-13px)}}
+    .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#111018}.strip-in{display:flex;justify-content:space-between;gap:22px;flex-wrap:wrap;padding:21px 0;color:#c5b9d6;font-size:11px;letter-spacing:1.5px;text-transform:uppercase}.strip span{display:flex;gap:10px;align-items:center}.strip i{width:4px;height:4px;border-radius:50%;background:#a987ff}
+    section{padding:100px 0}.section-label{color:var(--purple);font-size:11px;letter-spacing:2.2px;text-transform:uppercase;font-weight:700;margin-bottom:18px}.section-title{font-size:clamp(34px,4.5vw,54px);max-width:720px}.lead{color:var(--muted);font-size:16px;line-height:1.8;max-width:650px;margin-top:22px}
+    .manifesto{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}.manifesto-mark{font:800 170px/.8 Manrope;color:rgba(169,135,255,.12);letter-spacing:-15px}.manifesto p{font-size:22px;line-height:1.55;color:#e6dfef;margin:0}.manifesto p strong{color:var(--lilac);font-weight:600}
+    .services{background:linear-gradient(180deg,#111018,#09080d)}.service-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:45px}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.service{padding:28px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,rgba(51,35,77,.65),rgba(27,18,43,.55));min-height:235px;transition:.25s}.service:hover{transform:translateY(-5px);border-color:rgba(190,164,255,.45)}.service-num{font-size:11px;color:#a88bda;letter-spacing:1.5px}.service h3{font-size:23px;margin:30px 0 13px;letter-spacing:-.7px}.service p{color:#bdb2ca;font-size:13px;line-height:1.8;margin:0}.service-icon{float:right;color:#c6adff;font-size:21px}
+    .audience-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.audience-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}.audience{border:1px solid var(--line);border-radius:13px;padding:18px;background:rgba(255,255,255,.025);font-size:13px;color:#e7dfef}.audience:before{content:"↗";color:var(--purple);margin-right:10px}.note{margin-top:18px;color:#9f93ad;font-size:12px}
+    .method{background:#f4f0fa;color:#21152f}.method .section-label{color:#7651b7}.method .lead{color:#695f75}.method-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#ded5e9;border:1px solid #ded5e9;margin-top:45px}.method-item{background:#f8f6fb;padding:25px 22px}.method-item b{display:block;font:800 34px Manrope;color:#8e6acb;margin-bottom:20px}.method-item h3{font-size:17px;letter-spacing:-.4px;margin-bottom:9px}.method-item p{font-size:12px;color:#766d80;line-height:1.7;margin:0}
+    .cta{position:relative;overflow:hidden;text-align:center;background:radial-gradient(ellipse at 50% 120%,rgba(132,0,255,.28),transparent 55%),#111018;padding:105px 0}.cta .section-title{margin:auto}.cta .lead{margin:20px auto 30px}.cta-orbit{position:absolute;width:450px;height:450px;border:1px solid rgba(194,169,255,.1);border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 45px rgba(194,169,255,.025),0 0 0 90px rgba(194,169,255,.018);pointer-events:none}.cta .wrap{position:relative}
+    footer{padding:32px 0;border-top:1px solid var(--line);background:#050509}.foot{display:flex;justify-content:space-between;gap:25px;align-items:center;color:#a99eb7;font-size:11px}.foot-links{display:flex;gap:22px}.foot a:hover{color:white}.reveal{opacity:1;transform:none;transition:opacity .7s ease,transform .7s ease}body.motion-ready .reveal{opacity:0;transform:translateY(20px)}body.motion-ready .reveal.visible{opacity:1;transform:none}
+    @media(max-width:850px){.links{gap:16px}.hero-grid{grid-template-columns:1fr;gap:10px}.hero{padding:80px 0 60px}.hero-art{height:340px}.brand-stage{height:285px}.manifesto,.audience-grid{grid-template-columns:1fr;gap:35px}.manifesto-mark{font-size:100px}.service-grid{grid-template-columns:1fr 1fr}.method-grid{grid-template-columns:1fr 1fr}.service-head{display:block}.service-head .lead{margin-top:15px}}
+    @media(max-width:600px){.wrap{width:min(100% - 36px,1160px)}.brand-logo{width:145px}.nav{height:68px}.links{display:none;position:absolute;top:68px;left:0;right:0;background:#171027;padding:22px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.links.open{display:flex}.nav-cta{display:none}.menu{display:block}.hero{padding:70px 0 35px}h1{font-size:46px}.hero-copy{font-size:15px}.hero-art{height:300px}.fc1{right:0;top:22px}.fc2{left:0;bottom:25px}.strip-in{justify-content:flex-start;gap:14px;font-size:9px}section{padding:76px 0}.manifesto p{font-size:19px}.service-grid{grid-template-columns:1fr}.service{min-height:unset}.service h3{margin-top:22px}.audience-list{grid-template-columns:1fr 1fr}.method-grid{grid-template-columns:1fr 1fr}.method-item{padding:20px 16px}.cta{padding:80px 0}.foot{align-items:flex-start;flex-direction:column}.foot-links{flex-wrap:wrap}.section-title{font-size:37px}}
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#inicio" aria-label="Nexo Saúde início"><img class="brand-logo" src="nexo-logo.png" alt="Nexo Saúde"></a>
+      <nav class="links" id="navlinks"><a href="#sobre">A Nexo</a><a href="#solucoes">Soluções</a><a href="#especialidades">Para quem</a><a href="#metodo">Nosso olhar</a><a href="#contato">Contato</a></nav>
+      <a class="nav-cta" href="https://wa.me/5581985978207" target="_blank" rel="noopener">Vamos conversar ↗</a>
+      <button class="menu" id="menu" aria-label="Abrir menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div class="reveal">
+          <div class="eyebrow"><span class="dot"></span> Comunicação para o mercado da saúde</div>
+          <h1>O futuro da saúde também se <span class="gradient">constrói com comunicação.</span></h1>
+          <p class="hero-copy">A Nexo Saúde é uma agência de comunicação e marketing dedicada ao universo da saúde. Ajudamos profissionais, clínicas e empresas a construir marcas relevantes, fortalecer sua presença digital e se comunicar com clareza e consistência.</p>
+          <div class="hero-actions"><a class="btn" href="https://wa.me/5581985978207" target="_blank" rel="noopener">Converse com a Nexo <span>↗</span></a><a class="btn-outline" href="#solucoes">Conheça nossas soluções</a></div>
+        </div>
+        <div class="hero-art reveal" aria-label="Identidade visual Nexo Saúde"><div class="brand-stage"><div class="neon-arc arc-one"></div><div class="neon-arc arc-two"></div><img class="hero-logo" src="nexo-logo.png" alt="Nexo Saúde"></div><div class="float-card fc1"><b>Estratégia + criatividade</b>Uma nova perspectiva para sua marca</div><div class="float-card fc2"><b>Saúde em movimento</b>Comunicação com intenção</div></div>
+      </div>
+    </section>
+
+    <div class="strip"><div class="wrap strip-in"><span><i></i> Marcas mais fortes</span><span><i></i> Comunicação mais clara</span><span><i></i> Negócios em evolução</span><span><i></i> Saúde com propósito</span></div></div>
+
+    <section id="sobre">
+      <div class="wrap manifesto">
+        <div class="reveal"><div class="section-label">01 / A Nexo</div><div class="manifesto-mark">N.</div></div>
+        <div class="reveal"><h2 class="section-title">Não basta estar presente. É preciso <span class="gradient">fazer sentido.</span></h2><p style="margin-top:28px">A Nexo Saúde nasce da ideia de que <strong>uma boa comunicação conecta o que uma marca é ao valor que ela entrega.</strong> Trabalhamos para transformar presença digital em percepção, relacionamento e oportunidades reais de crescimento.</p><p style="font-size:14px;color:#b9afc9;margin-top:22px">Nosso trabalho começa antes da publicação: investigamos o momento do negócio, entendemos seus diferenciais e organizamos uma comunicação que faça sentido para quem oferece cuidado e para quem procura por ele. Da identidade visual ao conteúdo digital, cada ponto de contato precisa transmitir confiança, profissionalismo e personalidade.</p></div>
+      </div>
+    </section>
+
+    <section class="services" id="solucoes">
+      <div class="wrap">
+        <div class="service-head reveal"><div><div class="section-label">02 / O que fazemos</div><h2 class="section-title">Soluções para marcas que querem <span class="gradient">evoluir.</span></h2></div><p class="lead">Cada negócio tem um momento e uma necessidade. Por isso, reunimos soluções que podem atuar de forma integrada ou em projetos específicos — sempre com um direcionamento claro e alinhado aos objetivos da marca.</p></div>
+        <div class="service-grid">
+          <article class="service reveal"><span class="service-icon">✳</span><span class="service-num">01 — IDENTIDADE</span><h3>Branding & identidade</h3><p>Construção de marcas com personalidade, clareza e consistência visual e verbal.</p></article>
+          <article class="service reveal"><span class="service-icon">⌘</span><span class="service-num">02 — ESTRATÉGIA</span><h3>Estratégia de comunicação</h3><p>Direcionamento de posicionamento, mensagem e presença para aproximar marca e público.</p></article>
+          <article class="service reveal"><span class="service-icon">◈</span><span class="service-num">03 — CONTEÚDO</span><h3>Conteúdo & social media</h3><p>Planejamento e criação de conteúdo relevante, com linguagem e identidade reconhecíveis.</p></article>
+          <article class="service reveal"><span class="service-icon">▧</span><span class="service-num">04 — DESIGN</span><h3>Design & direção criativa</h3><p>Peças e experiências visuais que organizam a informação e fortalecem a percepção de valor.</p></article>
+          <article class="service reveal"><span class="service-icon">◎</span><span class="service-num">05 — DIGITAL</span><h3>Presença digital</h3><p>Uma comunicação integrada para que cada ponto de contato trabalhe a favor da marca.</p></article>
+          <article class="service reveal"><span class="service-icon">↗</span><span class="service-num">06 — DESENVOLVIMENTO</span><h3>Consultoria & crescimento</h3><p>Olhar estratégico para identificar oportunidades e construir próximos passos sustentáveis.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="especialidades">
+      <div class="wrap audience-grid">
+        <div class="reveal"><div class="section-label">03 / Para quem</div><h2 class="section-title">Conhecimento de mercado. <span class="gradient">Olhar especializado.</span></h2><p class="lead">Trabalhamos ao lado de quem transforma saúde, cuidado e bem-estar em profissão e negócio. A comunicação considera as particularidades de cada especialidade, respeitando a relação de confiança entre profissional e paciente.</p><p class="note">Cada especialidade tem desafios, públicos e jornadas diferentes. A comunicação precisa considerar essas particularidades.</p></div>
+        <div class="audience-list reveal"><div class="audience">Médicos e médicas</div><div class="audience">Clínicas e consultórios</div><div class="audience">Odontologia</div><div class="audience">Nutrologia e nutrição</div><div class="audience">Dermatologia e estética</div><div class="audience">Psicologia</div><div class="audience">Saúde integrativa</div><div class="audience">Bem-estar</div></div>
+      </div>
+    </section>
+
+    <section class="method" id="metodo">
+      <div class="wrap">
+        <div class="section-label">04 / Nosso olhar</div><h2 class="section-title">Comunicação com intenção. <span style="color:#8863c4">Criatividade com direção.</span></h2><p class="lead">Na saúde, comunicar bem exige responsabilidade. Acreditamos em conteúdo claro, informação cuidadosa e marcas que expressem sua essência sem promessas exageradas. Criatividade e estratégia caminham juntas para construir confiança ao longo do tempo.</p>
+        <div class="method-grid">
+          <div class="method-item"><b>01</b><h3>Entender</h3><p>Conhecer o negócio, o público, o contexto e os objetivos antes de propor caminhos.</p></div>
+          <div class="method-item"><b>02</b><h3>Direcionar</h3><p>Definir prioridades, mensagem e uma identidade coerente com o que a marca entrega.</p></div>
+          <div class="method-item"><b>03</b><h3>Construir</h3><p>Transformar o direcionamento em experiências, conteúdo e comunicação visual.</p></div>
+          <div class="method-item"><b>04</b><h3>Evoluir</h3><p>Acompanhar aprendizados e aprimorar a comunicação de forma contínua.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="contato">
+      <div class="cta-orbit"></div><div class="wrap reveal"><div class="section-label">05 / Vamos conversar</div><h2 class="section-title">Sua marca tem muito a comunicar. Vamos encontrar <span class="gradient">o melhor caminho.</span></h2><p class="lead">Se você quer organizar sua comunicação, fortalecer sua marca ou dar um próximo passo na presença digital do seu negócio, vamos conversar. Entender seu momento é o primeiro passo para encontrar uma solução adequada.</p><a class="btn" href="https://wa.me/5581985978207?text=Ol%C3%A1%2C%20Nexo%20Sa%C3%BAde!%20Quero%20conhecer%20as%20solu%C3%A7%C3%B5es%20de%20voc%C3%AAs." target="_blank" rel="noopener">Iniciar conversa no WhatsApp ↗</a></div>
+    </section>
+  </main>
+
+  <footer><div class="wrap foot"><a class="brand" href="#inicio"><img class="brand-logo footer-logo" src="nexo-logo.png" alt="Nexo Saúde"></a><span>© <span id="year"></span> Nexo Saúde. Todos os direitos reservados.</span><div class="foot-links"><a href="https://instagram.com/nexosaude.br" target="_blank" rel="noopener">Instagram ↗</a><a href="https://wa.me/5581985978207" target="_blank" rel="noopener">WhatsApp ↗</a></div></div></footer>
+  <script>
+    document.getElementById('year').textContent=new Date().getFullYear();
+    const menu=document.getElementById('menu'),links=document.getElementById('navlinks');
+    menu.addEventListener('click',()=>links.classList.toggle('open'));
+    links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+    if ('IntersectionObserver' in window) { document.body.classList.add('motion-ready'); const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.08}); document.querySelectorAll('.reveal').forEach(el=>observer.observe(el)); } else { document.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible')); }
+  </script>
+</body>
+</html>
