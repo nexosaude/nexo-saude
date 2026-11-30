@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nexosaude.github.io/nexo-saude/sitemap.xml
