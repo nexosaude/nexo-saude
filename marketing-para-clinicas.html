@@ -9,6 +9,20 @@
       gtag('js', new Date());
       gtag('config', 'G-7Y0LNGYTHR');
     </script>
+  <script>
+    // Mede cliques nos links de WhatsApp como evento personalizado no GA4.
+    document.addEventListener('click', function (event) {
+      const link = event.target.closest('a[href*="wa.me/"]');
+      if (!link || typeof gtag !== 'function') return;
+      gtag('event', 'whatsapp_click', {
+        link_url: link.href,
+        link_text: (link.innerText || link.getAttribute('aria-label') || 'WhatsApp').trim(),
+        page_path: window.location.pathname,
+        transport_type: 'beacon'
+      });
+    }, true);
+  </script>
+
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
